@@ -1,0 +1,68 @@
+.profile-container {
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.profile-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: transparent;
+  padding: 3rem 2rem;
+}
+
+.profile-title {
+  color: #fff;
+  font-size: 3rem;
+  font-weight: 400;
+  margin-bottom: 3rem;
+  text-align: left;
+}
+
+.profile-info-simple {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.info-row {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.info-label {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 400;
+  min-width: 180px;
+}
+
+.info-value {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 300;
+}
+
+.logout-btn {
+  width: auto;
+  margin-top: 2rem;
+  padding: 0.75rem 2rem;
+  background-color: #fff;
+  color: #000;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #e5e5e5;
+  border-color: transparent;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: #fff;
+}
